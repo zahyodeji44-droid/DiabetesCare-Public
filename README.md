@@ -28,8 +28,6 @@ No third-party runtime packages are required.
 
 ![DiabetesCare Homepage](screenshots/Homepage.png)
 
-
-
 ## Key Features
 
 **Health Journal**
@@ -84,11 +82,11 @@ Additional design information is available in `ARCHITECTURE.md`.
 
 **Prerequisites:** .NET 10 SDK
 
-Clone the repository:
+Clone the public repository:
 
 ```bash
-git clone https://github.com/zahyodeji44-droid/DiabetesCare.git
-cd DiabetesCare
+git clone https://github.com/zahyodeji44-droid/DiabetesCare-Public.git
+cd DiabetesCare-Public
 ```
 
 Run the application:
@@ -171,4 +169,4 @@ Active development — portfolio and educational project.
 
 **Developer:** Zahyad Kolawole
 
-**GitHub:** https://github.com/zahyodeji44-droid
+**GitHub:** https://github.com/zahyodeji44-droid/DiabetesCare-Public
